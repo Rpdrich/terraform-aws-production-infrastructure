@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+.DS_Store
+
+# Credentials and sensitive files
+*.pem
+*.key
+.env
+.env.*
